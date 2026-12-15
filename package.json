@@ -1,0 +1,13 @@
+{
+  "name": "bayern-transit-db-api",
+  "version": "1.0.0",
+  "description": "25s polling DB train delay and disruption reason API for Bayern Transit Dock",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
